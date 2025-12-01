@@ -1,0 +1,15 @@
+# Actor / scenario configuration
+scenario: S1
+actors:
+  count: 3
+
+# Scenario S6: Multi-robot scenario with multiple goals
+S6:
+  scenario: S6
+  actors:
+    count: 5  # More dynamic actors for multi-robot challenge
+  goals:
+    - [28, 28]  # Goal for robot 0 (top-right)
+    - [28, 1]   # Goal for robot 1 (top-left)
+    - [1, 28]   # Goal for robot 2 (bottom-right)
+  num_robots: 3

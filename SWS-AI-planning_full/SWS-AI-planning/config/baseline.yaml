@@ -1,0 +1,8 @@
+# Baseline robot and world configuration
+world:
+  width: 30
+  height: 30
+  obstacle_prob: 0.1
+robot:
+  max_v: 1.0
+  max_omega: 1.5
